@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gorras | Urbn Essences</title>
+
+    <meta name="description" content="Colección de gorras Urbn Essences en Posadas. Estilos urbanos y clásicos para completar tu look.">
+
+    <link rel="stylesheet" href="../estilos/estilos.css">
+    <link rel="icon" type="image/jpeg" href="../imagenes/logogarra.jpeg">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">
+        <a href="../index.html">
+            <img src="../imagenes/logo.jpeg" alt="Urbn Essences">
+        </a>
+    </div>
+
+    <div class="hamburguesa" id="hamburguesa">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <nav id="menu">
+        <ul>
+            <li><a href="../index.html#inicio">Inicio</a></li>
+            <li><a href="../index.html#perfumes">Perfumes</a></li>
+            <li><a href="../index.html#gorras">Gorras</a></li>
+            <li><a href="../index.html#bodysplash">Body Splash</a></li>
+            <li><a href="../index.html#nosotros">Nosotros</a></li>
+            <li><a href="../index.html#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HERO GORRAS -->
+<section class="hero">
+    <span class="hero-subtitulo">Urbn Essences</span>
+    <h1>Gorras con actitud.</h1>
+    <p>
+        Completá tu estilo con nuestras gorras. Diseños cómodos, modernos
+        y pensados para acompañarte todos los días.
+    </p>
+    <a href="#coleccion-gorras" class="btn">Ver colección</a>
+</section>
+
+<!-- COLECCIÓN GORRAS -->
+<section id="coleccion-gorras" class="section">
+
+    <h2>Nuestra colección de gorras</h2>
+
+    <p class="texto-categorias">
+        Elegí la que mejor va con tu estilo. Calidad, comodidad y personalidad
+        en cada detalle.
+    </p>
+
+    <div class="cards">
+
+        <!-- Gorra 1 -->
+        <div class="card">
+            <img src="../imagenes/gorra1.jpeg" alt="Gorra Atomize 1">
+            <h3>Gorra Chiacago Bulls</h3>
+            <p class="precio">$20.000</p>
+            <p>Estilo clásico y versátil para el día a día.</p>
+            <a href="https://wa.me/3764587365" target="_blank" rel="noopener noreferrer" class="btn-detalle">
+                Consultar por WhatsApp →
+            </a>
+        </div>
+
+        <!-- Gorra 2 -->
+        <div class="card">
+            <img src="../imagenes/gorras2.jpeg" alt="Gorra Atomize 2">
+            <h3>Gorra NY Gris/Azul</h3>
+            <p class="precio">$20.000</p>
+            <p>Diseño moderno con actitud urbana.</p>
+            <a href="https://wa.me/3764587365" target="_blank" rel="noopener noreferrer" class="btn-detalle">
+                Consultar por WhatsApp →
+            </a>
+        </div>
+
+        <!-- Gorra 3 -->
+        <div class="card">
+            <img src="../imagenes/gorras3.jpeg" alt="Gorra Atomize 3">
+            <h3>Gorra   NY Azul Oscuro</h3>
+            <p class="precio">$20.000</p>
+            <p>Comodidad y estilo para todos los días.</p>
+            <a href="https://wa.me/3764587365" target="_blank" rel="noopener noreferrer" class="btn-detalle">
+                Consultar por WhatsApp →
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Urbn Essences - Todos los derechos reservados</p>
+</footer>
+
+<!-- JAVASCRIPT DEL MENÚ -->
+<script>
+
+const hamburguesa = document.getElementById("hamburguesa");
+const menu = document.getElementById("menu");
+
+hamburguesa.addEventListener("click", () => {
+    menu.classList.toggle("activo");
+});
+
+document.querySelectorAll("#menu a").forEach(enlace => {
+    enlace.addEventListener("click", () => {
+        menu.classList.remove("activo");
+    });
+});
+
+</script>
+
+</body>
+</html>

@@ -1,18 +1,25 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Atomize Shop</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Urbn Essences | Perfumes y Gorras</title>
+
+    <meta name="description" content="Descubrí Urbn Essences en Posadas. Perfumes, fragancias y gorras para complementar tu estilo.">
+
     <link rel="stylesheet" href="estilos/estilos.css">
     <link rel="icon" type="image/jpeg" href="imagenes/logo.jpeg">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
+
 <body>
 
+<!-- HEADER -->
 <header>
     <div class="logo">
         <a href="#inicio">
-            <img src="imagenes/logo.jpeg" alt="Atomize Shop Logo">
+            <img src="imagenes/logo.jpeg" alt="Urbn Essences">
         </a>
     </div>
 
@@ -26,94 +33,417 @@
         <ul>
             <li><a href="#inicio">Inicio</a></li>
             <li><a href="#perfumes">Perfumes</a></li>
+            <li><a href="#gorras">Gorras</a></li>
             <li><a href="#bodysplash">Body Splash</a></li>
-            <li><a href="#nosotros">Quiénes Somos</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
             <li><a href="#contacto">Contacto</a></li>
         </ul>
     </nav>
 </header>
 
+
+<!-- INICIO -->
 <section id="inicio" class="hero">
-    <h1>Elegancia. Intensidad. Exclusividad.</h1>
-    <p>Perfumes originales de alta calidad</p>
-    <a href="#perfumes" class="btn">Descubrir Colección</a>
-</section>
 
-<section id="perfumes" class="section">
-    <h2>Nuestra Colección</h2>
+    <span class="hero-subtitulo">Urbn Essences</span>
 
-    <div class="cards">
+    <h1>Tu estilo, tu esencia.</h1>
 
-        <!-- Perfumes - Tarjeta única -->
-        <div class="card card-destacada">
-            <img src="imagenes/portada.jpeg" alt="Colección de Perfumes">
-            <h3>Perfumes</h3>
-            <p>Descubre nuestra colección exclusiva de perfumes originales. Fragancias intensas, elegantes y sofisticadas para cada ocasión.</p>
-            <a href="perfumes/perfumes.html" class="btn-detalle">Ver todos los perfumes →</a>
-        </div>
-
-    </div>
-</section>
-
-<section id="bodysplash" class="section">
-    <h2>Body Splash Victoria's Secret</h2>
-
-    <div class="cards">
-
-        <div class="card">
-            <img src="imagenes/body.jpg" alt="Body Splash Victoria's Secret">
-            <h3>Victoria's Secret</h3>
-            <p>
-                Fragancias frescas, dulces y ligeras ideales para el uso diario,
-                con ese toque femenino y seductor característico de la marca.
-            </p>
-            <a href="bodys/bodysplash.html" class="btn-detalle">Ver más</a>
-        </div>
-
-    </div>
-</section>
-
-<section id="nosotros" class="section dark">
-    <h2>Quiénes Somos</h2>
     <p>
-        Atomize es un emprendimiento dedicado a la venta de perfumes originales en Posadas.
-        Cuidamos cada detalle para que tengas una buena experiencia desde el primer mensaje hasta la entrega.
+        Fragancias que te identifican y accesorios que complementan tu estilo.
+        Descubrí todo lo que tenemos para vos.
     </p>
+
+    <button class="btn" onclick="irASeccion(1)">
+        Descubrir colección →
+    </button>
+
 </section>
 
+
+<!-- CARRUSEL PRINCIPAL -->
+<main class="carrusel-principal">
+
+    <button class="flecha-seccion izquierda"
+            onclick="moverSeccion(-1)"
+            aria-label="Sección anterior">
+        &#10094;
+    </button>
+
+    <div class="ventana-secciones">
+
+        <div class="contenido-secciones" id="contenidoSecciones">
+
+            <!-- PERFUMES -->
+            <section id="perfumes" class="section seccion-slide">
+
+                <div class="contenido-slide">
+
+                    <span class="etiqueta-slide">NUESTRA COLECCIÓN</span>
+
+                    <h2>Perfumes</h2>
+
+                    <p>
+                        Fragancias originales, intensas y sofisticadas.
+                        Encontrá el aroma ideal para cada momento y dejá tu esencia.
+                    </p>
+
+                    <div class="cards">
+
+                        <div class="card card-destacada">
+
+                            <img src="imagenes/portada.jpeg" alt="Colección de perfumes">
+
+                            <h3>Perfumes originales</h3>
+
+                            <p>
+                                Descubrí nuestra selección de fragancias
+                                para cada estilo y ocasión.
+                            </p>
+
+                            <a href="perfumes/perfumes.html" class="btn-detalle">
+                                Explorar perfumes →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- GORRAS -->
+            <section id="gorras" class="section seccion-slide">
+
+                <div class="contenido-slide">
+
+                    <span class="etiqueta-slide">COMPLEMENTÁ TU LOOK</span>
+
+                    <h2>Gorras</h2>
+
+                    <p>
+                        Dale personalidad a tu outfit con nuestra colección
+                        de gorras. Diferentes estilos para acompañarte todos los días.
+                    </p>
+
+                    <div class="cards">
+
+                        <div class="card card-destacada">
+
+                            <img src="imagenes/logogorra.jpeg" alt="Colección de gorras">
+
+                            <h3>Colección de gorras</h3>
+
+                            <p>
+                                Estilos urbanos y clásicos para que elijas
+                                la que mejor va con vos.
+                            </p>
+
+                            <a href="gorras/gorras.html" class="btn-detalle">
+                                Explorar gorras →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- BODY SPLASH -->
+            <section id="bodysplash" class="section seccion-slide">
+
+                <div class="contenido-slide">
+
+                    <span class="etiqueta-slide">FRESCURA Y AROMA</span>
+
+                    <h2>Body Splash</h2>
+
+                    <p>
+                        Fragancias frescas, dulces y ligeras para acompañarte
+                        durante el día y darle un toque especial a tu rutina.
+                    </p>
+
+                    <div class="cards">
+
+                        <div class="card card-destacada">
+
+                            <img src="imagenes/body.jpg" alt="Body Splash Victoria's Secret">
+
+                            <h3>Victoria's Secret</h3>
+
+                            <p>
+                                Conocé nuestra colección de Body Splash
+                                y encontrá tu fragancia favorita.
+                            </p>
+
+                            <a href="bodys/bodysplash.html" class="btn-detalle">
+                                Ver colección →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </div>
+
+
+    <!-- FLECHA DERECHA -->
+    <button class="flecha-seccion derecha"
+            onclick="moverSeccion(1)"
+            aria-label="Siguiente sección">
+        &#10095;
+    </button>
+
+
+    <!-- PUNTOS DEL CARRUSEL -->
+    <div class="puntos-secciones" id="puntosSecciones"></div>
+
+</main>
+
+
+<!-- QUIÉNES SOMOS (FUERA DEL CARRUSEL) -->
+<section id="nosotros" class="section dark">
+
+    <span class="etiqueta-slide">CONOCÉ NUESTRA MARCA</span>
+
+    <h2>Quiénes Somos</h2>
+
+    <p>
+        En Urbn Essences somos un emprendimiento de Posadas, Misiones,
+        dedicado a ofrecer perfumes, fragancias y accesorios que combinan
+        calidad, estilo y personalidad.
+
+        <br><br>
+
+        Nuestro objetivo es brindarte una buena experiencia de compra,
+        atención personalizada y productos para que encuentres aquello
+        que mejor representa tu estilo.
+    </p>
+
+</section>
+
+
+<!-- CONTACTO (FUERA DEL CARRUSEL) -->
 <section id="contacto" class="section">
-    <h2>Contacto</h2>
+
+    <span class="etiqueta-slide">ESTAMOS PARA AYUDARTE</span>
+
+    <h2>Conectá con Urbn Essences</h2>
+
+    <p>
+        ¿Te interesa alguno de nuestros productos?
+        Contactanos y conocé más sobre nuestra colección.
+    </p>
 
     <div class="redes">
-        <a href="https://www.instagram.com/atomize_shop?igsh=cjBrMHEzcHZtOWpv" target="_blank">
-            <img src="imagenes/instagram.svg" alt="Instagram Atomize Shop" class="icono-red">
+
+        <a href="https://www.instagram.com/atomize_shop?igsh=cjBrMHEzcHZtOWpv"
+           target="_blank" rel="noopener noreferrer">
+            <img src="imagenes/instagram.svg"
+                 alt="Instagram Urbn Essences"
+                 class="icono-red">
         </a>
 
-        <a href="https://wa.me/3764587365" target="_blank">
-            <img src="imagenes/whatsapp.svg" alt="WhatsApp Atomize Shop" class="icono-red">
+        <a href="https://wa.me/3764587365"
+           target="_blank" rel="noopener noreferrer">
+            <img src="imagenes/whatsapp.svg"
+                 alt="WhatsApp Urbn Essences"
+                 class="icono-red">
         </a>
 
-        <a href="https://www.tiktok.com/@atomize.shop?_r=1&_t=ZS-95hDHVQKWVo" target="_blank">
-            <img src="imagenes/tiktok.svg" alt="Tiktok de Atomize Shop" class="icono-red">
+        <a href="https://www.tiktok.com/@atomize.shop?_r=1&_t=ZS-95hDHVQKWVo"
+           target="_blank" rel="noopener noreferrer">
+            <img src="imagenes/tiktok.svg"
+                 alt="TikTok Urbn Essences"
+                 class="icono-red">
         </a>
 
-        <a href="https://www.facebook.com/share/1CeS39CvfM/" target="_blank">
-            <img src="imagenes/facebook.svg" alt="Facebook Atomize Shop" class="icono-red">
+        <a href="https://www.facebook.com/share/1CeS39CvfM/"
+           target="_blank" rel="noopener noreferrer">
+            <img src="imagenes/facebook.svg"
+                 alt="Facebook Urbn Essences"
+                 class="icono-red">
         </a>
+
     </div>
+
 </section>
 
+
+<!-- FOOTER -->
 <footer>
-    <p>© 2026 Atomize Shop - Todos los derechos reservados</p>
+    <p>© 2026 Urbn Essences - Todos los derechos reservados</p>
 </footer>
 
+
+<!-- JAVASCRIPT -->
 <script>
+
+// MENÚ HAMBURGUESA
 const hamburguesa = document.getElementById("hamburguesa");
 const menu = document.getElementById("menu");
 
 hamburguesa.addEventListener("click", () => {
     menu.classList.toggle("activo");
 });
+
+
+// CARRUSEL
+const contenido = document.getElementById("contenidoSecciones");
+const secciones = document.querySelectorAll(".seccion-slide");
+const puntos = document.getElementById("puntosSecciones");
+
+let seccionActual = 0;
+
+
+// CREAR PUNTOS AUTOMÁTICAMENTE
+secciones.forEach((seccion, indice) => {
+
+    const punto = document.createElement("button");
+
+    punto.classList.add("punto-seccion");
+    punto.setAttribute("aria-label", "Ir a " + seccion.id);
+
+    punto.addEventListener("click", () => {
+        irASeccion(indice);
+    });
+
+    puntos.appendChild(punto);
+
+});
+
+
+// ACTUALIZAR CARRUSEL
+function actualizarCarrusel() {
+
+    contenido.style.transform =
+        `translateX(-${seccionActual * 100}%)`;
+
+    document.querySelectorAll(".punto-seccion").forEach((punto, indice) => {
+
+        punto.classList.toggle(
+            "activo",
+            indice === seccionActual
+        );
+
+    });
+
+    document.querySelector(".flecha-seccion.izquierda").disabled =
+        seccionActual === 0;
+
+    document.querySelector(".flecha-seccion.derecha").disabled =
+        seccionActual === secciones.length - 1;
+
+}
+
+
+// MOVER A LA SIGUIENTE O ANTERIOR
+function moverSeccion(direccion) {
+
+    const nuevaSeccion = seccionActual + direccion;
+
+    if (nuevaSeccion >= 0 && nuevaSeccion < secciones.length) {
+        irASeccion(nuevaSeccion);
+    }
+
+}
+
+
+// IR A UNA SECCIÓN ESPECÍFICA
+function irASeccion(indice) {
+
+    if (indice < 0 || indice >= secciones.length) return;
+
+    seccionActual = indice;
+
+    actualizarCarrusel();
+
+}
+
+
+// NAVEGACIÓN DEL MENÚ
+document.querySelectorAll("#menu a").forEach(enlace => {
+
+    enlace.addEventListener("click", (evento) => {
+
+        const destino = enlace.getAttribute("href");
+
+        menu.classList.remove("activo");
+
+        if (destino === "#inicio") {
+            return;
+        }
+
+        const indice = Array.from(secciones).findIndex(
+            seccion => "#" + seccion.id === destino
+        );
+
+        if (indice !== -1) {
+
+            evento.preventDefault();
+
+            irASeccion(indice);
+
+            document.querySelector(".carrusel-principal").scrollIntoView({
+                behavior: "smooth"
+            });
+
+        }
+
+    });
+
+});
+
+
+// NAVEGACIÓN CON TECLADO
+document.addEventListener("keydown", (evento) => {
+
+    if (evento.key === "ArrowRight") moverSeccion(1);
+
+    if (evento.key === "ArrowLeft") moverSeccion(-1);
+
+});
+
+
+// DESLIZAR CON EL DEDO EN CELULARES
+let inicioToque = 0;
+
+contenido.addEventListener("touchstart", (evento) => {
+
+    inicioToque = evento.changedTouches[0].screenX;
+
+}, { passive: true });
+
+
+contenido.addEventListener("touchend", (evento) => {
+
+    const finalToque = evento.changedTouches[0].screenX;
+
+    const diferencia = inicioToque - finalToque;
+
+    if (Math.abs(diferencia) > 50) {
+
+        moverSeccion(diferencia > 0 ? 1 : -1);
+
+    }
+
+}, { passive: true });
+
+
+// INICIAR
+actualizarCarrusel();
+
 </script>
 
 </body>

@@ -1,3 +1,8 @@
+
+/* =====================================================
+   CONFIGURACIÓN GENERAL
+===================================================== */
+
 * {
     margin: 0;
     padding: 0;
@@ -5,12 +10,20 @@
     font-family: 'Segoe UI', sans-serif;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     background: #ffffff;
     color: #000;
 }
 
-/* HEADER */
+
+/* =====================================================
+   HEADER
+===================================================== */
+
 header {
     display: flex;
     justify-content: space-between;
@@ -18,6 +31,7 @@ header {
     padding: 15px 50px;
     background: #000;
     position: fixed;
+    top: 0;
     width: 100%;
     z-index: 1000;
 }
@@ -27,7 +41,11 @@ header {
     object-fit: contain;
 }
 
-/* NAV */
+
+/* =====================================================
+   NAVEGACIÓN
+===================================================== */
+
 nav ul {
     display: flex;
     list-style: none;
@@ -44,7 +62,11 @@ nav a:hover {
     opacity: 0.7;
 }
 
-/* HAMBURGUESA */
+
+/* =====================================================
+   MENÚ HAMBURGUESA
+===================================================== */
+
 .hamburguesa {
     display: none;
     flex-direction: column;
@@ -58,17 +80,28 @@ nav a:hover {
     background: white;
 }
 
-/* HERO */
+
+/* =====================================================
+   HERO
+===================================================== */
+
 .hero {
-    height: 100vh;
+    min-height: 100vh;
     background: black;
     color: white;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding-top: 80px;
+    padding: 100px 20px 40px;
     text-align: center;
+}
+
+.hero-subtitulo {
+    font-size: 14px;
+    letter-spacing: 6px;
+    margin-bottom: 20px;
+    color: #ccc;
 }
 
 .hero h1 {
@@ -77,17 +110,25 @@ nav a:hover {
 }
 
 .hero p {
+    max-width: 600px;
+    line-height: 1.7;
     margin-bottom: 25px;
 }
 
-/* BOTÓN */
+
+/* =====================================================
+   BOTONES
+===================================================== */
+
 .btn {
     padding: 12px 35px;
     background: black;
     color: white;
-    border: 2px solid black;
+    border: 2px solid white;
     transition: 0.3s;
+    cursor: pointer;
     text-decoration: none;
+    font-size: 15px;
 }
 
 .btn:hover {
@@ -95,60 +136,92 @@ nav a:hover {
     color: black;
 }
 
-.btn-detalle{
-    display:inline-block;
-    margin-top:15px;
-    padding:10px 20px;
-    border:1px solid black;
-    text-decoration:none;
-    color:black;
-    font-size:14px;
-    transition:0.3s;
-}
-
-.btn-detalle:hover{
-    background:black;
-    color:white;
-}
-
-/* SECCIONES */
-.section {
-    background: white;
+.btn-detalle {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: 1px solid black;
+    text-decoration: none;
     color: black;
-    padding: 120px 50px;
-    text-align: center;
-}
-
-.section.dark {
-    background: black;
-    color: white;
-}
-.redes a {
-    color: black;
-    font-size: 28px;
-    margin: 0 15px;
+    font-size: 14px;
     transition: 0.3s;
 }
 
-.redes {
-    margin-top: 40px;
+.btn-detalle:hover {
+    background: black;
+    color: white;
+}
+
+
+/* =====================================================
+   CARRUSEL PRINCIPAL DE SECCIONES
+===================================================== */
+
+.carrusel-principal {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    padding: 100px 70px 70px;
     display: flex;
-    justify-content: center;
     align-items: center;
+    justify-content: center;
+    background: #fff;
+    overflow: hidden;
 }
 
-.icono-red {
-    width: 60px;
-    height: 60px;
-    transition: 0.3s ease;
+.ventana-secciones {
+    width: 100%;
+    max-width: 1300px;
+    overflow: hidden;
 }
 
-.icono-red:hover {
-    transform: scale(1.05);
-    opacity: 0.85;
+.contenido-secciones {
+    display: flex;
+    width: 100%;
+    transition: transform 0.6s ease-in-out;
+    touch-action: pan-y;
 }
 
-/* CARDS */
+.seccion-slide {
+    flex: 0 0 100%;
+    width: 100%;
+    min-width: 100%;
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 30px;
+}
+
+.contenido-slide {
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+}
+
+.contenido-slide h2 {
+    font-size: 38px;
+    margin: 15px 0 20px;
+}
+
+.contenido-slide > p {
+    max-width: 650px;
+    margin: 0 auto 15px;
+    line-height: 1.8;
+}
+
+.etiqueta-slide {
+    font-size: 12px;
+    letter-spacing: 5px;
+    color: #777;
+}
+
+
+/* =====================================================
+   TARJETAS
+===================================================== */
+
 .cards {
     display: flex;
     justify-content: center;
@@ -178,21 +251,184 @@ nav a:hover {
     color: white;
 }
 
-.btn-outline {
-    margin-top: 15px;
-    padding: 10px 25px;
-    border: 2px solid black;
-    background: transparent;
+.card-destacada {
+    width: 350px;
+    padding: 30px;
+}
+
+.card-destacada img {
+    height: 350px;
+}
+
+.card-destacada p {
+    margin: 15px 0;
+    line-height: 1.6;
+}
+
+.card-destacada .btn-detalle {
+    font-size: 16px;
+    padding: 12px 30px;
+    background: black;
+    color: white;
+    border: none;
+    transition: 0.3s;
+}
+
+.card-destacada .btn-detalle:hover {
+    background: #333;
+    transform: scale(1.05);
+}
+
+.seccion-slide .cards {
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.seccion-slide .card {
+    width: 350px;
+    max-width: 100%;
+}
+
+.seccion-slide .card img {
+    height: 300px;
+}
+
+
+/* =====================================================
+   FLECHAS DEL CARRUSEL PRINCIPAL
+===================================================== */
+
+.flecha-seccion {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 55px;
+    height: 55px;
+    border: none;
+    border-radius: 50%;
+    background: #000;
+    color: #fff;
+    font-size: 25px;
+    cursor: pointer;
+    z-index: 20;
+    transition: 0.3s;
+}
+
+.flecha-seccion:hover:not(:disabled) {
+    background: #444;
+    transform: translateY(-50%) scale(1.08);
+}
+
+.flecha-seccion:disabled {
+    opacity: 0.2;
+    cursor: not-allowed;
+}
+
+.flecha-seccion.izquierda {
+    left: 15px;
+}
+
+.flecha-seccion.derecha {
+    right: 15px;
+}
+
+
+/* =====================================================
+   PUNTOS DEL CARRUSEL
+===================================================== */
+
+.puntos-secciones {
+    position: absolute;
+    bottom: 25px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.punto-seccion {
+    width: 11px;
+    height: 11px;
+    border: none;
+    border-radius: 50%;
+    background: #ccc;
     cursor: pointer;
     transition: 0.3s;
 }
 
-.card:hover .btn-outline {
-    border: 2px solid white;
+.punto-seccion.activo {
+    background: #000;
+    transform: scale(1.3);
+}
+
+
+/* =====================================================
+   SECCIONES GENERALES
+===================================================== */
+
+.section {
+    background: white;
+    color: black;
+    padding: 120px 50px;
+    text-align: center;
+}
+
+.section h2 {
+    margin-bottom: 25px;
+    font-size: 32px;
+}
+
+.section p {
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.8;
+}
+
+.section.dark {
+    background: black;
     color: white;
 }
 
-/* FOOTER */
+.section.dark .etiqueta-slide {
+    color: #ccc;
+}
+
+
+/* =====================================================
+   REDES SOCIALES
+===================================================== */
+
+.redes {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.redes a {
+    transition: 0.3s;
+}
+
+.icono-red {
+    width: 60px;
+    height: 60px;
+    transition: 0.3s ease;
+}
+
+.icono-red:hover {
+    transform: scale(1.1);
+    opacity: 0.85;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
 footer {
     background: black;
     color: white;
@@ -200,9 +436,10 @@ footer {
     text-align: center;
 }
 
-/* ============================================================ */
-/* ESTILOS DEL CARRUSEL PARA PERFUMES.HTML                      */
-/* ============================================================ */
+
+/* =====================================================
+   CARRUSEL DE PERFUMES Y GORRAS
+===================================================== */
 
 .carrusel-container {
     position: relative;
@@ -230,6 +467,9 @@ footer {
     gap: 40px;
     padding: 20px;
 }
+
+
+/* FLECHAS */
 
 .btn-carrusel {
     position: absolute;
@@ -263,7 +503,9 @@ footer {
     right: 10px;
 }
 
-/* Indicadores / puntos */
+
+/* INDICADORES */
+
 .indicadores {
     text-align: center;
     margin-top: 20px;
@@ -284,9 +526,10 @@ footer {
     background: #333;
 }
 
-/* ============================================================ */
-/* DETALLE PERFUME (para los slides del carrusel)              */
-/* ============================================================ */
+
+/* =====================================================
+   DETALLE DE PRODUCTOS
+===================================================== */
 
 .detalle-perfume {
     padding: 120px 10%;
@@ -361,6 +604,11 @@ footer {
     color: black;
 }
 
+
+/* =====================================================
+   VISOR DE IMÁGENES
+===================================================== */
+
 #visor {
     position: fixed;
     top: 0;
@@ -379,52 +627,12 @@ footer {
     max-height: 90%;
 }
 
-/* ============================================================ */
-/* RESPONSIVE                                                   */
-/* ============================================================ */
 
-@media(max-width: 768px){
+/* =====================================================
+   RESPONSIVE
+===================================================== */
 
-    nav {
-        position: absolute;
-        top: 80px;
-        right: 0;
-        background: black;
-        width: 200px;
-        display: none;
-        flex-direction: column;
-        padding: 20px;
-    }
-
-    nav ul {
-        flex-direction: column;
-        gap: 20px;
-    }
-
-    nav.activo {
-        display: flex;
-    }
-
-    .hamburguesa {
-        display: flex;
-    }
-
-    /* Botones del carrusel más pequeños en móvil */
-    .btn-carrusel {
-        font-size: 30px;
-        padding: 12px 10px;
-        width: 45px;
-        height: 45px;
-    }
-
-    .carrusel-slide .detalle-container {
-        flex-direction: column;
-        align-items: center;
-        gap: 20px;
-    }
-}
-
-@media(max-width: 900px){
+@media (max-width: 900px) {
 
     .detalle-container {
         flex-direction: column;
@@ -471,7 +679,124 @@ footer {
 
 }
 
-@media(max-width:500px){
+
+@media (max-width: 768px) {
+
+    /* MENÚ */
+
+    nav {
+        position: absolute;
+        top: 80px;
+        right: 0;
+        background: black;
+        width: 200px;
+        display: none;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav.activo {
+        display: flex;
+    }
+
+    .hamburguesa {
+        display: flex;
+    }
+
+
+    /* CARRUSEL PRINCIPAL */
+
+    .carrusel-principal {
+        min-height: 100vh;
+        padding: 100px 45px 70px;
+    }
+
+    .seccion-slide {
+        min-height: 650px;
+        padding: 40px 10px;
+    }
+
+    .contenido-slide h2 {
+        font-size: 29px;
+    }
+
+    .contenido-slide > p {
+        font-size: 14px;
+    }
+
+    .seccion-slide .card {
+        width: 300px;
+        padding: 20px;
+    }
+
+    .seccion-slide .card img {
+        height: 250px;
+    }
+
+    .flecha-seccion {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+
+    .flecha-seccion.izquierda {
+        left: 5px;
+    }
+
+    .flecha-seccion.derecha {
+        right: 5px;
+    }
+
+    .puntos-secciones {
+        bottom: 20px;
+    }
+
+
+    /* REDES */
+
+    .redes {
+        gap: 15px;
+    }
+
+    .icono-red {
+        width: 45px;
+        height: 45px;
+    }
+
+    /* CARRUSEL DE PRODUCTOS */
+
+    .btn-carrusel {
+        font-size: 30px;
+        padding: 12px 10px;
+        width: 45px;
+        height: 45px;
+    }
+
+    .carrusel-slide .detalle-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    /* SECCIONES */
+
+    .section {
+        padding: 100px 20px;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .hero h1 {
+        font-size: 2rem;
+    }
 
     .detalle-perfume {
         padding: 100px 20px;
@@ -495,32 +820,22 @@ footer {
         width: 35px;
         height: 35px;
     }
-}
-/* Tarjeta destacada para "Ver todos los perfumes" */
-.card-destacada {
-    width: 350px; /* Más ancha que las demás */
-    padding: 30px;
-}
 
-.card-destacada img {
-    height: 350px; /* Imagen más grande */
-}
+    .contenido-slide h2 {
+        font-size: 25px;
+    }
 
-.card-destacada p {
-    margin: 15px 0;
-    line-height: 1.6;
-}
+    .seccion-slide .card {
+        width: 100%;
+        padding: 15px;
+    }
 
-.card-destacada .btn-detalle {
-    font-size: 16px;
-    padding: 12px 30px;
-    background: black;
-    color: white;
-    border: none;
-    transition: 0.3s;
-}
+    .seccion-slide .card img {
+        height: 210px;
+    }
 
-.card-destacada .btn-detalle:hover {
-    background: #333;
-    transform: scale(1.05);
+    .section h2 {
+        font-size: 26px;
+    }
+
 }
